@@ -1,0 +1,26 @@
+.egg-toast {
+  position: fixed;
+  bottom: 24px;
+  left: 50%;
+  transform: translateX(-50%) translateY(20px);
+  background: var(--text);
+  color: var(--bg);
+  font-family: var(--font-mono);
+  font-size: 13px;
+  padding: 12px 20px;
+  border-radius: 10px;
+  opacity: 0;
+  pointer-events: none;
+  transition: all 0.35s ease;
+  z-index: 100;
+  box-shadow: var(--shadow);
+}
+.egg-toast--show {
+  opacity: 1;
+  transform: translateX(-50%) translateY(0);
+}
+
+body.egg-active .status-dot--ok,
+body.egg-active .status-dot--warn {
+  background: var(--down) !important;
+}
